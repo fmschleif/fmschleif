@@ -1,6 +1,6 @@
 ![Frank-Michael Schleif — machine learning, scientific computing and Atari 8-bit](assets/profile-banner.svg)
 
-Research implementations, practical developer tools, and projects connecting modern software with Atari 8-bit hardware.
+Research software, collaborations, practical developer tools, and projects connecting modern software with Atari 8-bit hardware.
 
 **[Public repositories](https://github.com/fmschleif?tab=repositories)** · **[Research software & downloads](https://personen.fiw.thws.de/schleif/software.xhtml)** · **[Publications](https://personen.fiw.thws.de/schleif/publication.xhtml)**
 
@@ -27,13 +27,13 @@ Research implementations, practical developer tools, and projects connecting mod
 </td>
 <td width="50%" valign="top">
 <h3>🧪 <a href="https://github.com/fmschleif/ASKFExperiments">ASKF experiments</a></h3>
-<p>Experiments comparing CPU and GPU implementations of Adaptive Subspace Kernel Fusion, including vector-output ASKF.</p>
+<p><strong>Code by Peter Preinesberger.</strong> Experiments comparing ASKF CPU, ASKF GPU and voASKF GPU implementations.</p>
 <p><sub>Python · Kernel methods · CPU / GPU experiments</sub></p>
 </td>
 </tr>
 </table>
 
-[Browse my own public repositories →](https://github.com/search?q=owner%3Afmschleif+fork%3Afalse&type=repositories)
+[Browse public repositories excluding forks →](https://github.com/search?q=owner%3Afmschleif+fork%3Afalse&type=repositories)
 
 ## Research software
 
