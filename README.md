@@ -2,7 +2,7 @@
 
 Research software, collaborations, practical developer tools, and projects connecting modern software with Atari 8-bit hardware.
 
-**[Public repositories](https://github.com/fmschleif?tab=repositories)** · **[Research software & downloads](https://personen.fiw.thws.de/schleif/software.xhtml)** · **[Publications](https://personen.fiw.thws.de/schleif/publication.xhtml)**
+**[Public repositories](https://github.com/fmschleif?tab=repositories&type=source)** · **[Research software & downloads](https://personen.fiw.thws.de/schleif/software.xhtml)** · **[Publications](https://personen.fiw.thws.de/schleif/publication.xhtml)**
 
 ## Featured public projects
 
@@ -20,20 +20,16 @@ Research software, collaborations, practical developer tools, and projects conne
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
+<td colspan="2" valign="top">
 <h3>📐 <a href="https://github.com/fmschleif/meb-guided-random-projection">MEB-guided random projection</a></h3>
 <p>Research experiments on data-dependent projection dimensions, Minimum Enclosing Ball coresets, and Euclidean and RBF-induced geometries.</p>
 <p><sub>MATLAB · Dimensionality reduction · Research code</sub></p>
 </td>
-<td width="50%" valign="top">
-<h3>🧪 <a href="https://github.com/fmschleif/ASKFExperiments">ASKF experiments</a></h3>
-<p><strong>Code by Peter Preinesberger.</strong> Experiments comparing ASKF CPU, ASKF GPU and voASKF GPU implementations.</p>
-<p><sub>Python · Kernel methods · CPU / GPU experiments</sub></p>
-</td>
+
 </tr>
 </table>
 
-[Browse public repositories excluding forks →](https://github.com/search?q=owner%3Afmschleif+fork%3Afalse&type=repositories)
+[More source repositories →](https://github.com/search?q=owner%3Afmschleif+fork%3Afalse&type=repositories)
 
 ## Research software
 
@@ -49,6 +45,6 @@ Research implementations and co-authored toolboxes are also available through my
 
 ## Explore further
 
-- **[All public repositories](https://github.com/fmschleif?tab=repositories)** — projects, experiments and forks.
+- **[Source repositories](https://github.com/fmschleif?tab=repositories&type=source)** — public source repositories, with forks filtered out.
 - **[Research software archive](https://personen.fiw.thws.de/schleif/software.xhtml)** — additional implementations and the associated papers.
 - **[Publications](https://personen.fiw.thws.de/schleif/publication.xhtml)** — research context and references.
