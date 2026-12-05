@@ -14,18 +14,22 @@ Research software, collaborations, practical developer tools, and projects conne
 <p><sub>Python · C · Linux · Atari hardware</sub></p>
 </td>
 <td width="50%" valign="top">
+<h3>💾 <a href="https://github.com/fmschleif/MCBinder">MCBinder</a></h3>
+<p>Access Atari 1050 disks directly from Linux through a Lotharek USB adapter. Midnight Commander integration, FUSE file access, ATR backup and restore, and disk formatting.</p>
+<p><sub>Python · C · Linux · Atari storage</sub></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 <h3>🛠️ <a href="https://github.com/fmschleif/vscode-altirra-debug">VS Code / Altirra debugger</a></h3>
 <p>An experimental debugger for Atari 8-bit ATasm programs: registers, memory, display and keyboard input from VS Code.</p>
 <p><sub>JavaScript · VS Code · 6502 development</sub></p>
 </td>
-</tr>
-<tr>
-<td colspan="2" valign="top">
+<td width="50%" valign="top">
 <h3>📐 <a href="https://github.com/fmschleif/meb-guided-random-projection">MEB-guided random projection</a></h3>
 <p>Research experiments on data-dependent projection dimensions, Minimum Enclosing Ball coresets, and Euclidean and RBF-induced geometries.</p>
 <p><sub>MATLAB · Dimensionality reduction · Research code</sub></p>
 </td>
-
 </tr>
 </table>
 
